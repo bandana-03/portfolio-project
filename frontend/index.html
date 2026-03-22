@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HANDS ON DATA</title>
+  <!-- Link to your external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="#description">About</a>
+  <a href="#dataEntry">Enter Data</a>
+  <a href="#folders">Your Folders</a>
+</nav>
+
+<header id="description">
+  <h1>HANDS ON DATA</h1>
+  <p>Store your personal data and manage your documents securely. View, edit, and delete files anytime!</p>
+</header>
+
+<section id="dataEntry">
+  <h2>Enter Your Data</h2>
+  <form id="userForm" enctype="multipart/form-data">
+    <input type="text" id="name" placeholder="Your Name" required />
+    <input type="email" id="email" placeholder="Your Email" required />
+    
+    <div class="drop-zone" id="dropZone">
+      Drag & Drop files here or click to select
+      <input type="file" id="files" multiple style="display:none;" />
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<section id="folders">
+  <h2>Your Documents</h2>
+  <ul id="fileList"></ul>
+</section>
+
+<!-- Link to your external JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
